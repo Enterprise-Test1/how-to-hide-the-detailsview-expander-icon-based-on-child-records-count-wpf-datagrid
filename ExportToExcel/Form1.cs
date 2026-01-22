@@ -28,7 +28,7 @@ namespace SfDataGrid_Demo
             InitializeComponent();
             sfDataGrid1.DataSource = new OrderInfoCollection().OrdersListDetails;
 
-            sfDataGrid2.DataSource = new OrderInfoCollection().OrdersListDetails1;
+            ///sfDataGrid2.DataSource = new OrderInfoCollection().OrdersListDetails1;
         }
         #endregion
 
@@ -80,3 +80,4 @@ namespace SfDataGrid_Demo
         }
     }
 }
+
